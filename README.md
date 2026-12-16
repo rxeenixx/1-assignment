@@ -8,8 +8,7 @@ A Java simulation of microbes inside a petri dish (`Microbe` and `PetriDish`), m
 2. Class Design & Architecture
 - `Microbe`: encapsulates identity (`name`, `species`), state (`energy`, `size`, `generation`, `alive`), and behaviors (`eat`, `live`, `divide`, `isAlive`).
 - `PetriDish`: manages a fixed-capacity array of `Microbe` instances (`label`, `slots`, `count`) with `add`, `feedAll`, `tick`, `removeDead`, and summary statistics.
-
-![Class Diagram](docs/classes.png)
+ 
 
 3. How to Compile and Run
 Compile from the project directory (without `package` declarations):
