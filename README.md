@@ -18,9 +18,9 @@ javac -d out src/*.java
 java -cp out PetriTests
 java -cp out Main
 
-4. Test & Simulation Output
-Unit / Behavior Tests (PetriTests)![PetriTests Output](Снимок экрана 2026-12-16 183723.png)
-Simulation Run (Main)![Main Simulation Output](Снимок экрана 16 12 2026 183946.png)
+4. Test & Simulation 
+Unit / Behavior Tests (PetriTests)![PetriTests Output](Снимок%20экрана%202026-12-16%20183723.png)
+Simulation Run (Main)![Main Simulation Output](Снимок%20экрана%2016.12.2026%20183946.png)
 
 5. Notes & Limitations
 Fixed capacity dish array; dead microbes are removed during cleanup/tick steps.
